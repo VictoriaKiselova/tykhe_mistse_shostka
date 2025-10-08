@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Licorice&display=swap");
+
+body {
+  font-family: "Licorice", cursive;
+}
